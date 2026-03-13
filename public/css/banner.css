@@ -1,0 +1,24 @@
+/* Tùy chỉnh khung chứa banner */
+.custom-carousel-img {
+    width: 100%;
+    height: 500px; /* Bạn có thể tăng lên 600px nếu muốn to hơn */
+    object-fit: contain; /* QUAN TRỌNG: Nó sẽ hiện hết ảnh, không bị mất hình */
+    background-color: #000; /* Thêm nền đen cho những chỗ ảnh không lấp đầy */
+    filter: brightness(0.9);
+    transition: transform 0.5s ease;
+}
+
+.carousel-inner {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Hiệu ứng chữ đè lên ảnh cho chuyên nghiệp */
+.carousel-caption {
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    padding-bottom: 30px;
+}
